@@ -1,0 +1,9 @@
+{
+	"name": "root",
+	"private": true,
+	"type": "module",
+	"workspaces": ["packages/*"],
+	"devDependencies": {
+		"vite-plus": "1.9.0"
+	}
+}
